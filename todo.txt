@@ -1,0 +1,9 @@
+test cases:
+create card < needs -- create move
+create move
+delete card < needs -- delete move
+delete move
+update card
+update move
+view card < needs -- view moves
+view all cards < needs -- view moves
